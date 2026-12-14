@@ -1,12 +1,16 @@
 <div align="center">
 
+![Sanjay Hibare — Embedded Systems and Firmware](assets/embedded-banner.gif)
+
 # Sanjay Hibare
 
 ### Embedded Systems & Firmware Development
 
 **B.Tech E&TC · 2026 | Emertxe Trained | Open to Entry-Level Roles**
 
-`C / C++` · `Embedded C` · `Microcontrollers` · `Linux` · `FreeRTOS`
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Embedded C](https://img.shields.io/badge/Embedded_C-164E63?style=flat-square) ![Linux](https://img.shields.io/badge/Linux-1E293B?style=flat-square&logo=linux&logoColor=white) ![FreeRTOS](https://img.shields.io/badge/FreeRTOS-176B55?style=flat-square)
+
+**Building at the intersection of hardware and software.**
 
 [![GitHub](https://img.shields.io/badge/GitHub-S4NJA9-181717?style=for-the-badge&logo=github)](https://github.com/S4NJA9)
 [![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Sanjay_leetcode4999/)
@@ -48,6 +52,8 @@ SANJAY_HIBARE.elf
 | Additional technologies | Shell scripting, Python, TensorFlow/Keras, React.js, ThingSpeak |
 
 ## Projects
+
+> A portfolio of academic and training projects, from low-level C programming to connected embedded devices.
 
 ### Embedded Systems & IoT
 
@@ -240,6 +246,20 @@ flowchart TD
 - **106+ LeetCode problems solved** — programming and problem-solving practice.
 - **Vice President**, IoT Club; **Vice Secretary**, Orchid Innovation Club.
 
+## Microcontroller Development
+
+**PIC18F4580 | MPLAB X IDE | XC8**
+
+Practical training and ongoing exercises cover GPIO and LED patterns, switch interfacing and debouncing, timers, interrupts, EEPROM and multiplexed seven-segment displays.
+
+```mermaid
+flowchart LR
+    A[Inputs and sensors] --> B[PIC18F4580]
+    B --> C[Register-level firmware]
+    C --> D[Outputs and displays]
+    B --- E[Timers and interrupts]
+```
+
 ## Current Focus
 
 - Register-level microcontroller programming and peripheral interfacing.
@@ -262,5 +282,7 @@ Open to entry-level opportunities in Embedded Software Engineering, Firmware Eng
 <div align="center">
 
 **Learn · Build · Debug · Improve**
+
+![Profile followers](https://img.shields.io/github/followers/S4NJA9?style=flat-square&logo=github&label=Followers)
 
 </div>
