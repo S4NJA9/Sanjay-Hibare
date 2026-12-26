@@ -1,19 +1,19 @@
 
 <div align="center">
 
-# Sanjay Hibare
+# SANJAY HIBARE
 
-### Embedded Software | Embedded Systems | Firmware Development
+### Embedded Systems & Firmware Development
 
-**B.Tech Electronics & Telecommunication Engineering — 2026**
+**From Low-Level Code to Hardware Integration**
 
-**Emertxe Embedded Systems Trainee | Open to Entry-Level Opportunities**
+`C/C++` · `Embedded C` · `Microcontrollers` · `Linux` · `RTOS`
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/S4NJA9)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Sanjay_leetcode4999/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sanjayhibare2004@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-S4NJA9-181717?style=for-the-badge&logo=github)](https://github.com/S4NJA9)
+[![LeetCode](https://img.shields.io/badge/LeetCode-140%2B_Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Sanjay_leetcode4999/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sanjayhibare2004@gmail.com)
 
-**Navi Mumbai, Maharashtra, India**
+[About](#about-me) · [Tech Stack](#tech-stack) · [Projects](#project-workspace) · [Architecture](#system-architecture) · [Contact](#connect-with-me)
 
 </div>
 
@@ -21,180 +21,295 @@
 
 ## About Me
 
-I am a 2026 B.Tech Electronics and Telecommunication Engineering graduate from N. K. Orchid College of Engineering and Technology, Solapur, currently pursuing the Emertxe Certified Embedded Professional Program at Emertxe Information Technologies, Bengaluru.
+I am an Electronics and Telecommunication Engineering graduate (2026), currently exploring embedded software and firmware development through professional training at Emertxe, Bengaluru.
 
-I have a strong foundation in C, C++, Embedded C, Data Structures and Algorithms, with hands-on experience in microcontroller programming, register-level development, peripheral interfacing, and hardware-software integration.
+I enjoy understanding how hardware works, writing low-level software, reading datasheets, configuring microcontroller registers, and transforming engineering concepts into functional systems.
 
-My technical interests include embedded software development, firmware engineering, automotive embedded systems, and real-time systems.
+My GitHub is a workspace for documenting projects, experimenting with embedded technologies, and improving my engineering skills.
 
-I am actively seeking entry-level engineering opportunities where I can apply my technical knowledge and problem-solving skills to develop reliable and efficient embedded solutions.
+```text
+SANJAY_HIBARE.elf
+
+[ OK ] Electronics & Telecommunication Engineering
+[ OK ] C, C++ and Data Structures
+[ OK ] Microcontroller Programming
+[ OK ] 140+ LeetCode Problems Solved
+[ OK ] 2x Student Spot Award — Emertxe
+
+[ >> ] Exploring Firmware Development
+[ >> ] Learning Real-Time Embedded Systems
+[ >> ] Building Hardware-Software Solutions
+
+STATUS: OPEN TO ENGINEERING OPPORTUNITIES
+```
 
 ---
 
-## Technical Skills
+## Tech Stack
 
-| Domain | Technologies & Skills |
+### Programming
+
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Embedded C](https://img.shields.io/badge/Embedded_C-374151?style=flat-square)
+
+### Microcontrollers & Platforms
+
+![PIC](https://img.shields.io/badge/PIC18F4580-CC0000?style=flat-square&logo=microchip&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![ESP8266](https://img.shields.io/badge/ESP8266-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino_Mega-00878F?style=flat-square&logo=arduino&logoColor=white)
+
+### Embedded Development
+
+![GPIO](https://img.shields.io/badge/GPIO-374151?style=flat-square)
+![Timers](https://img.shields.io/badge/Timers-374151?style=flat-square)
+![Interrupts](https://img.shields.io/badge/Interrupts-374151?style=flat-square)
+![ADC](https://img.shields.io/badge/ADC-374151?style=flat-square)
+![PWM](https://img.shields.io/badge/PWM-374151?style=flat-square)
+![EEPROM](https://img.shields.io/badge/EEPROM-374151?style=flat-square)
+
+### Communication & Networking
+
+![UART](https://img.shields.io/badge/UART-0F766E?style=flat-square)
+![SPI](https://img.shields.io/badge/SPI-0F766E?style=flat-square)
+![I2C](https://img.shields.io/badge/I2C-0F766E?style=flat-square)
+![CAN](https://img.shields.io/badge/CAN-0F766E?style=flat-square)
+![USB](https://img.shields.io/badge/USB-0F766E?style=flat-square)
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-0F766E?style=flat-square)
+![UDP](https://img.shields.io/badge/UDP-0F766E?style=flat-square)
+
+### Operating Systems & Development Tools
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![RTOS](https://img.shields.io/badge/RTOS-374151?style=flat-square)
+![MPLAB](https://img.shields.io/badge/MPLAB_X-CC0000?style=flat-square)
+![XC8](https://img.shields.io/badge/XC8-CC0000?style=flat-square)
+![GCC](https://img.shields.io/badge/GCC-374151?style=flat-square)
+![GDB](https://img.shields.io/badge/GDB-374151?style=flat-square)
+![Make](https://img.shields.io/badge/GNU_Make-374151?style=flat-square)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)
+![Proteus](https://img.shields.io/badge/Proteus-1D4ED8?style=flat-square)
+![Keil](https://img.shields.io/badge/Keil_uVision-008000?style=flat-square)
+
+---
+
+## Project Workspace
+
+### Embedded Systems & IoT
+
+| Project | What It Does | Platform |
+|---|---|---|
+| Automotive Car Black Box | Vehicle event acquisition, storage and retrieval | PIC18F4580 |
+| Smart Crop Monitoring & Disease Detection | Environmental monitoring and CNN-based disease detection | ESP32 |
+| Smart Waste Management | Automated lid control and real-time fill-level monitoring | Arduino + ESP32 |
+
+### C Programming & Data Structures
+
+| Project | Core Implementation |
 |---|---|
-| Programming Languages | C, C++, Embedded C |
-| Programming Concepts | Pointers, Structures, Dynamic Memory Allocation, Bitwise Operations, File Handling, Memory Management, OOP |
-| Data Structures & Algorithms | Arrays, Linked Lists, Hashing, Searching, Sorting |
-| Microcontrollers & Platforms | PIC18F4580, ESP32, ESP8266, Arduino Mega |
-| Embedded Systems | Register-Level Programming, GPIO, Timers, PWM, Counters, Interrupts, EEPROM, ADC Fundamentals |
-| Peripheral Interfacing | CLCD, Seven-Segment Displays, Keypads, Sensors, Actuators |
-| Communication Protocols | UART, SPI, I2C, CAN, USB, Wi-Fi, Bluetooth Fundamentals |
-| Networking | TCP/IP, UDP |
-| Hardware Skills | Circuit Prototyping, Component Soldering, Hardware-Software Integration |
-| Operating Systems | Linux Internals (Basic), RTOS |
-| Development Tools | MPLAB X IDE, XC8, GCC, GDB, GNU Make, GitHub, Arduino IDE, Proteus, Keil µVision |
-| Additional Technologies | ThingSpeak, TensorFlow, Keras, React.js |
+| Inverted Search | Hashing, linked lists and file indexing |
+| [Arbitrary Precision Calculator](https://github.com/S4NJA9/apc) | Large integer arithmetic using linked lists |
+| MP3 Tag Reader | Binary parsing and ID3 metadata extraction |
+| Image Steganography | Bitwise manipulation and binary file processing |
+| [Address Book](https://github.com/S4NJA9/address-book) | Structures, pointers and persistent storage |
 
 ---
 
-## Featured Projects
+## Project Deep Dive
 
-### 01. Automotive Car Black Box
+<details>
+<summary><b>Automotive Car Black Box</b> — Embedded Firmware</summary>
 
-**Technologies:** PIC18F4580, Embedded C, ADC, EEPROM, Timers, Interrupts, GPIO, CLCD, UART, MPLAB X IDE, XC8
+### Overview
 
-A microcontroller-based vehicle event logging system designed to monitor simulated vehicle speed, timestamps, and operational events.
+A PIC18F4580-based vehicle event logging system implementing register-level peripheral configuration and non-volatile data storage.
 
-**Key Features:**
+### Implementation
 
-- Register-level firmware development using Embedded C.
-- ADC-based vehicle speed acquisition.
-- GPIO-based keypad interfacing and hardware timer configuration.
-- EEPROM-based non-volatile event storage and retrieval.
-- Password-protected access and menu-driven navigation.
-- CLCD-based visualization and UART-based serial data transfer.
+- ADC-based speed acquisition
+- Hardware timer-based time tracking
+- EEPROM event storage
+- Password-protected menu navigation
+- CLCD visualization
+- UART-based log transfer
 
-### 02. IoT-Based Smart Crop Monitoring and Disease Detection
+**Stack:** Embedded C, PIC18F4580, MPLAB X, XC8
 
-**Technologies:** ESP32, Embedded C, Sensors, Solar Power, Wi-Fi, ThingSpeak, TensorFlow, Keras, React.js
+</details>
 
-An integrated agricultural monitoring system combining IoT-based environmental monitoring with CNN-based plant disease detection.
+<details>
+<summary><b>Smart Crop Monitoring & Disease Detection</b> — IoT + Machine Learning</summary>
 
-**Key Features:**
+### Overview
 
-- Monitoring of five environmental parameters: soil moisture, rainfall, temperature, humidity, and gas levels.
-- Hardware prototyping using a general-purpose PCB (perfboard).
-- Manual circuit wiring and component soldering.
-- Solar and wired charging system integration.
-- Remote environmental monitoring through ThingSpeak.
-- CNN-based plant disease detection and React.js visualization.
+An agricultural monitoring platform combining environmental sensor acquisition, wireless communication and image-based disease detection.
 
-### 03. MP3 Tag Reader
+### Implementation
 
-**Technologies:** Advanced C, Binary File Handling, Pointers, Structures, String Manipulation, ID3 Metadata
+- Five environmental monitoring parameters
+- ESP32-based sensor acquisition
+- ThingSpeak cloud integration
+- Hand-soldered perfboard prototype
+- Solar and wired charging
+- CNN-based disease detection
+- React.js web interface
 
-A command-line application developed in C to extract and display metadata from MP3 audio files.
+**Stack:** ESP32, ThingSpeak, TensorFlow, Keras, React.js
 
-**Key Features:**
+</details>
 
-- Binary file parsing and ID3 metadata extraction.
-- Retrieval of title, artist, and album information.
-- File pointer manipulation and string processing.
-- Command-line argument handling.
-- Structure-based metadata organization.
+<details>
+<summary><b>Smart Waste Management</b> — Hardware-Software Integration</summary>
 
-### 04. IoT-Based Smart Waste Management System
+### Overview
 
-**Technologies:** Arduino, ESP32, Embedded C, PIR Sensor, Ultrasonic Sensor, Servo Motor, Wi-Fi, Local Web Dashboard
+An automated waste monitoring system integrating sensors, actuator control and wireless data communication.
 
-An automated waste management system designed for contactless lid operation and real-time waste-level monitoring.
+### Implementation
 
-**Key Features:**
+- PIR-based motion detection
+- Servo-controlled lid operation
+- Ultrasonic fill-level measurement
+- ESP32 Wi-Fi communication
+- Locally hosted web dashboard
 
-- PIR sensor-based motion detection.
-- Automated lid operation using a servo motor.
-- Ultrasonic sensor-based waste fill-level measurement.
-- ESP32-based wireless data transmission.
-- Locally hosted web dashboard for real-time monitoring.
-- Integration of sensor acquisition, actuator control, and wireless communication.
+**Stack:** Arduino, ESP32, Embedded C, Sensors
 
----
+</details>
 
-## C Programming & Data Structures Projects
+<details>
+<summary><b>MP3 Tag Reader</b> — Advanced C</summary>
 
-| Project | Description |
-|---|---|
-| Inverted Search | File-based word indexing and searching using hashing and linked lists |
-| [Arbitrary Precision Calculator](https://github.com/S4NJA9/apc) | Arithmetic operations on large integers using linked lists and dynamic memory allocation |
-| Image Steganography | Encoding and extracting hidden data using bitwise operations and binary file handling |
-| [Address Book](https://github.com/S4NJA9/address-book) | Contact management application using structures, pointers, and persistent file storage |
+### Overview
 
----
+A command-line application for reading and displaying structured metadata from MP3 files.
 
-## Professional Training
+### Implementation
 
-### Emertxe Information Technologies, Bengaluru
+- Binary file parsing
+- ID3 metadata extraction
+- Pointer and string manipulation
+- Command-line argument handling
+- Structure-based data organization
 
-**Emertxe Certified Embedded Professional Program**
+**Stack:** C, File Handling, Pointers, Structures
 
-March 2026 – Present
-
-Core Training Areas:
-
-- Advanced C Programming
-- C++ Programming
-- Data Structures and Algorithms
-- Linux Internals
-- Embedded C Programming
-- Microcontrollers
-
-Practical training includes register-level programming, peripheral configuration, dynamic memory management, firmware development, debugging, and hardware interfacing.
+</details>
 
 ---
 
-## Education
+## System Architecture
 
-**B.Tech — Electronics & Telecommunication Engineering**
+### Automotive Car Black Box
 
-N. K. Orchid College of Engineering & Technology, Solapur
+```mermaid
+flowchart LR
+    POT["Speed Input"] --> ADC["ADC"]
+    KEY["Keypad"] --> MCU["PIC18F4580"]
+    ADC --> MCU
+    TIMER["Hardware Timer"] --> MCU
+    MCU --> LCD["CLCD Display"]
+    MCU <--> EEPROM[("EEPROM")]
+    MCU --> UART["UART Interface"]
 
-2022 – 2026 | CGPA: 7.1/10
+    classDef hardware fill:#0f766e,stroke:#0f766e,color:#fff
+    classDef controller fill:#1d4ed8,stroke:#1d4ed8,color:#fff
+    class POT,KEY,LCD,EEPROM hardware
+    class MCU,ADC,TIMER,UART controller
+```
+
+### Smart Crop Monitoring & Disease Detection
+
+```mermaid
+flowchart LR
+    S["Environmental Sensors"] --> ESP["ESP32"]
+    ESP -->|Wi-Fi| CLOUD[("ThingSpeak")]
+    CLOUD --> WEB["React.js Dashboard"]
+    IMG["Leaf Image"] --> CNN["CNN Model"]
+    CNN --> RESULT["Disease Detection"]
+    RESULT --> WEB
+
+    classDef hardware fill:#0f766e,stroke:#0f766e,color:#fff
+    classDef software fill:#1d4ed8,stroke:#1d4ed8,color:#fff
+    class S,ESP hardware
+    class CLOUD,WEB,IMG,CNN,RESULT software
+```
+
+### Smart Waste Management
+
+```mermaid
+flowchart TD
+    START(["System Ready"]) --> PIR{"Motion Detected?"}
+    PIR -->|Yes| OPEN["Open Lid"]
+    OPEN --> CLOSE["Close Lid"]
+    PIR -->|No| LEVEL["Measure Fill Level"]
+    CLOSE --> LEVEL
+    LEVEL --> ESP["ESP32"]
+    ESP --> WEB["Local Web Dashboard"]
+    WEB --> START
+
+    classDef hardware fill:#0f766e,stroke:#0f766e,color:#fff
+    classDef software fill:#1d4ed8,stroke:#1d4ed8,color:#fff
+    class PIR,OPEN,CLOSE,LEVEL hardware
+    class ESP,WEB software
+```
 
 ---
 
-## Achievements
+## Engineering Journey
 
-- **Student Spot Award — Emertxe (2026)**  
-  Recognized for dedication and engagement in Data Structures and Algorithms.
+```text
+2022 ── Started Electronics & Telecommunication Engineering
+  │
+  ├── Electronics, IoT and Hardware Projects
+  │
+2026 ── Joined Emertxe Embedded Systems Program
+  │
+  ├── Advanced C & C++
+  ├── Data Structures and Algorithms
+  ├── Linux Internals
+  ├── Microcontroller Programming
+  ├── Register-Level Development
+  │
+ NOW ── Building Embedded Software & Firmware Skills
+```
 
-- **Student Spot Award — Emertxe (2026)**  
-  Recognized for dedication and engagement in Linux Internals.
+### Recognition & Problem Solving
 
-- **140+ LeetCode Problems Solved**  
-  Demonstrated consistent practice in data structures, algorithms, and programming problem-solving.
+- Student Spot Award — Data Structures and Algorithms, Emertxe
+- Student Spot Award — Linux Internals, Emertxe
+- 140+ programming problems solved on LeetCode
 
 ---
 
-## Career Interests
+## Current Focus
 
-Open to entry-level opportunities in:
-
-- Embedded Software Engineering
-- Embedded Systems Engineering
-- Firmware Engineering
-- Embedded C Development
-- Automotive Embedded Systems
-
-**Preferred Job Location:** Maharashtra, India
+- Low-level microcontroller programming
+- Embedded firmware architecture
+- Communication protocol implementation
+- Linux internals and RTOS fundamentals
+- Hardware debugging and peripheral interfacing
+- Building and documenting practical engineering projects
 
 ---
 
-## Contact
+## Connect With Me
 
-| Platform | Details |
-|---|---|
-| Email | [sanjayhibare2004@gmail.com](mailto:sanjayhibare2004@gmail.com) |
-| GitHub | [S4NJA9](https://github.com/S4NJA9) |
-| LeetCode | [Sanjay_leetcode4999](https://leetcode.com/u/Sanjay_leetcode4999/) |
-| Location | Navi Mumbai, Maharashtra, India |
+Interested in embedded software, firmware engineering, automotive electronics, IoT, and industrial automation.
+
+Open to entry-level engineering opportunities in Maharashtra, India.
+
+[![Email](https://img.shields.io/badge/Email-Get_in_Touch-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:sanjayhibare2004@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-S4NJA9-181717?style=flat-square&logo=github)](https://github.com/S4NJA9)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/Sanjay_leetcode4999/)
 
 ---
 
 <div align="center">
 
 **Learn · Build · Debug · Improve**
+
+*Exploring the intersection of hardware and software.*
 
 </div>
